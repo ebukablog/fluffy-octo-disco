@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="<google-adsense-account" content="ca-pub-9368369458162861">
+
+  <title>My First GitHub Site with AdSense</title>
+  <style>
+    body 
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 40px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    section {
+      margin: 30px auto;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My GitHub Pages Site</h1>
+  </header>
+
+  <section>
+    <p>Hello world! 👋 This is my very first website hosted on GitHub Pages.  
+    I’m also connecting it with Google AdSense to display ads in the future.</p>
+    <div style="margin:20px 0;">
+      <p><em>Ad will show here once approved</em></p>
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
+           data-ad-slot="1234567890"
+           data-ad-format="auto"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+  </section>
+
+  <footer>
+    <p>Powered by GitHub Pages | Connected with Google AdSense</p>
+  </footer>
+
+</body>
+</html>
